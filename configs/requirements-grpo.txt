@@ -1,0 +1,8 @@
+# Linux GPU training. Install the CUDA 12.8 PyTorch wheel and matching
+# flash-attn separately according to the host's driver and PyTorch ABI.
+-r ../requirements.txt
+numpy>=1.26,<2
+pyarrow>=19
+vllm==0.9.1
+ray[default]==2.55.1
+verl[vllm] @ git+https://github.com/verl-project/verl.git@86e8123643c982343b11fa21dc1df96ab07ced3d

@@ -1,0 +1,161 @@
+contrast,left_run,right_run,scope,n_pairs,metric,delta,ci_low,ci_high,interpretation
+Full-T0,full_seed42,t0_seed42,overall,600,em,0.19166666666666668,0.155,0.23,complete graph-subsystem total effect
+Full-T0,full_seed42,t0_seed42,overall,600,f1,0.1871992839032313,0.15112328563858168,0.22478362853642464,complete graph-subsystem total effect
+Full-T0,full_seed42,t0_seed42,overall,600,q_src,0.19964026815046548,0.163492256102511,0.23649187472675953,complete graph-subsystem total effect
+Full-T0,full_seed42,t0_seed42,overall,600,support_src,-0.0033333333333333335,-0.04666666666666667,0.04,complete graph-subsystem total effect
+Full-T0,full_seed42,t0_seed42,2wiki,200,em,0.255,0.19,0.32,complete graph-subsystem total effect
+Full-T0,full_seed42,t0_seed42,2wiki,200,f1,0.2429354811854812,0.18137891552891552,0.30597608363858364,complete graph-subsystem total effect
+Full-T0,full_seed42,t0_seed42,2wiki,200,q_src,0.27983537296037303,0.21792865537240544,0.3432444368131869,complete graph-subsystem total effect
+Full-T0,full_seed42,t0_seed42,2wiki,200,support_src,0.025,-0.035,0.085,complete graph-subsystem total effect
+Full-T0,full_seed42,t0_seed42,hotpotqa,200,em,0.19,0.12,0.26,complete graph-subsystem total effect
+Full-T0,full_seed42,t0_seed42,hotpotqa,200,f1,0.18147619047619049,0.11312966269841272,0.24947628968253968,complete graph-subsystem total effect
+Full-T0,full_seed42,t0_seed42,hotpotqa,200,q_src,0.1974678571428571,0.13000612103174602,0.2645794642857144,complete graph-subsystem total effect
+Full-T0,full_seed42,t0_seed42,hotpotqa,200,support_src,0.095,0.03,0.16,complete graph-subsystem total effect
+Full-T0,full_seed42,t0_seed42,musique,200,em,0.13,0.07,0.19,complete graph-subsystem total effect
+Full-T0,full_seed42,t0_seed42,musique,200,f1,0.1371861800480221,0.07876811655084683,0.19701419634824238,complete graph-subsystem total effect
+Full-T0,full_seed42,t0_seed42,musique,200,q_src,0.12161757434816643,0.06253127800562011,0.18178026409537096,complete graph-subsystem total effect
+Full-T0,full_seed42,t0_seed42,musique,200,support_src,-0.13,-0.22,-0.04,complete graph-subsystem total effect
+P0-T0,p0_seed42,t0_seed42,overall,600,em,-0.02,-0.055,0.015,graph interface and budget-matched placebo control flow
+P0-T0,p0_seed42,t0_seed42,overall,600,f1,-0.008555318520488795,-0.044789729172043415,0.027893383320898787,graph interface and budget-matched placebo control flow
+P0-T0,p0_seed42,t0_seed42,overall,600,q_src,-0.03297531883607732,-0.06690563333188142,0.0006187350505316737,graph interface and budget-matched placebo control flow
+P0-T0,p0_seed42,t0_seed42,overall,600,support_src,-0.17833333333333334,-0.22333333333333333,-0.13333333333333333,graph interface and budget-matched placebo control flow
+P0-T0,p0_seed42,t0_seed42,2wiki,200,em,-0.055,-0.125,0.015,graph interface and budget-matched placebo control flow
+P0-T0,p0_seed42,t0_seed42,2wiki,200,f1,-0.0567063492063492,-0.12565486111111107,0.011357341269841257,graph interface and budget-matched placebo control flow
+P0-T0,p0_seed42,t0_seed42,2wiki,200,q_src,-0.06018968253968253,-0.1267775,0.004940912698412659,graph interface and budget-matched placebo control flow
+P0-T0,p0_seed42,t0_seed42,2wiki,200,support_src,-0.115,-0.18,-0.05,graph interface and budget-matched placebo control flow
+P0-T0,p0_seed42,t0_seed42,hotpotqa,200,em,-0.01,-0.065,0.045,graph interface and budget-matched placebo control flow
+P0-T0,p0_seed42,t0_seed42,hotpotqa,200,f1,-0.006638888888888881,-0.06862331349206349,0.056677380952380715,graph interface and budget-matched placebo control flow
+P0-T0,p0_seed42,t0_seed42,hotpotqa,200,q_src,-0.030068452380952394,-0.09056689484126988,0.03019517857142854,graph interface and budget-matched placebo control flow
+P0-T0,p0_seed42,t0_seed42,hotpotqa,200,support_src,-0.12,-0.205,-0.04,graph interface and budget-matched placebo control flow
+P0-T0,p0_seed42,t0_seed42,musique,200,em,0.005,-0.045,0.06,graph interface and budget-matched placebo control flow
+P0-T0,p0_seed42,t0_seed42,musique,200,f1,0.037679282533771695,-0.018972779961266808,0.09475715297774123,graph interface and budget-matched placebo control flow
+P0-T0,p0_seed42,t0_seed42,musique,200,q_src,-0.008667821587597132,-0.05655713229194268,0.03903694510200408,graph interface and budget-matched placebo control flow
+P0-T0,p0_seed42,t0_seed42,musique,200,support_src,-0.3,-0.38,-0.22,graph interface and budget-matched placebo control flow
+W0-P0,w0_seed42,p0_seed42,overall,600,em,0.12,0.08333333333333333,0.15833333333333333,structured candidate and edge-carrying commit feedback
+W0-P0,w0_seed42,p0_seed42,overall,600,f1,0.10797587651999421,0.07009057044534983,0.1455991945554445,structured candidate and edge-carrying commit feedback
+W0-P0,w0_seed42,p0_seed42,overall,600,q_src,0.1276206243103302,0.08995630074106174,0.16494353542291046,structured candidate and edge-carrying commit feedback
+W0-P0,w0_seed42,p0_seed42,overall,600,support_src,0.13333333333333333,0.08833333333333333,0.17666666666666667,structured candidate and edge-carrying commit feedback
+W0-P0,w0_seed42,p0_seed42,2wiki,200,em,0.125,0.05,0.2,structured candidate and edge-carrying commit feedback
+W0-P0,w0_seed42,p0_seed42,2wiki,200,f1,0.12196825396825398,0.04906339285714286,0.19534940476190477,structured candidate and edge-carrying commit feedback
+W0-P0,w0_seed42,p0_seed42,2wiki,200,q_src,0.08349325396825398,0.011460069444444441,0.15519023809523802,structured candidate and edge-carrying commit feedback
+W0-P0,w0_seed42,p0_seed42,2wiki,200,support_src,-0.02,-0.09,0.05,structured candidate and edge-carrying commit feedback
+W0-P0,w0_seed42,p0_seed42,hotpotqa,200,em,0.155,0.095,0.22,structured candidate and edge-carrying commit feedback
+W0-P0,w0_seed42,p0_seed42,hotpotqa,200,f1,0.14780952380952378,0.08701101190476188,0.21087787698412688,structured candidate and edge-carrying commit feedback
+W0-P0,w0_seed42,p0_seed42,hotpotqa,200,q_src,0.18337797619047624,0.11715598214285713,0.24989612599206343,structured candidate and edge-carrying commit feedback
+W0-P0,w0_seed42,p0_seed42,hotpotqa,200,support_src,0.2,0.12,0.28,structured candidate and edge-carrying commit feedback
+W0-P0,w0_seed42,p0_seed42,musique,200,em,0.08,0.02,0.14,structured candidate and edge-carrying commit feedback
+W0-P0,w0_seed42,p0_seed42,musique,200,f1,0.0541498517822047,-0.0068189580435903865,0.11428553623663908,structured candidate and edge-carrying commit feedback
+W0-P0,w0_seed42,p0_seed42,musique,200,q_src,0.11599064277226041,0.06253343701845539,0.1713492418386352,structured candidate and edge-carrying commit feedback
+W0-P0,w0_seed42,p0_seed42,musique,200,support_src,0.22,0.14,0.3,structured candidate and edge-carrying commit feedback
+D4-W0,d4_seed42,w0_seed42,overall,600,em,0.09833333333333333,0.06666666666666667,0.13,functional live episode-state persistence and readback
+D4-W0,d4_seed42,w0_seed42,overall,600,f1,0.10426341713841715,0.07329252333314835,0.13560196285196285,functional live episode-state persistence and readback
+D4-W0,d4_seed42,w0_seed42,overall,600,q_src,0.13155369792244795,0.09868490433756058,0.16510692104770233,functional live episode-state persistence and readback
+D4-W0,d4_seed42,w0_seed42,overall,600,support_src,0.09,0.051666666666666666,0.12833333333333333,functional live episode-state persistence and readback
+D4-W0,d4_seed42,w0_seed42,2wiki,200,em,0.165,0.105,0.225,functional live episode-state persistence and readback
+D4-W0,d4_seed42,w0_seed42,2wiki,200,f1,0.1810136252636253,0.12091060189810192,0.24289001415251402,functional live episode-state persistence and readback
+D4-W0,d4_seed42,w0_seed42,2wiki,200,q_src,0.2508242313242313,0.1845691152597402,0.3176650412087911,functional live episode-state persistence and readback
+D4-W0,d4_seed42,w0_seed42,2wiki,200,support_src,0.17,0.11,0.235,functional live episode-state persistence and readback
+D4-W0,d4_seed42,w0_seed42,hotpotqa,200,em,0.045,-0.005,0.095,functional live episode-state persistence and readback
+D4-W0,d4_seed42,w0_seed42,hotpotqa,200,f1,0.04971703296703296,0.004049610805860808,0.09645833333333331,functional live episode-state persistence and readback
+D4-W0,d4_seed42,w0_seed42,hotpotqa,200,q_src,0.05978250915750917,0.010856982600732602,0.10928867902930399,functional live episode-state persistence and readback
+D4-W0,d4_seed42,w0_seed42,hotpotqa,200,support_src,0.005,-0.055,0.06,functional live episode-state persistence and readback
+D4-W0,d4_seed42,w0_seed42,musique,200,em,0.085,0.035,0.14,functional live episode-state persistence and readback
+D4-W0,d4_seed42,w0_seed42,musique,200,f1,0.08205959318459317,0.02998830613830614,0.1356325396825397,functional live episode-state persistence and readback
+D4-W0,d4_seed42,w0_seed42,musique,200,q_src,0.0840543532856033,0.033471634511322006,0.13605205064033188,functional live episode-state persistence and readback
+D4-W0,d4_seed42,w0_seed42,musique,200,support_src,0.095,0.02,0.17,functional live episode-state persistence and readback
+Full-D4,full_seed42,d4_seed42,overall,600,em,-0.006666666666666667,-0.035,0.021666666666666667,explicit B_graph shaping
+Full-D4,full_seed42,d4_seed42,overall,600,f1,-0.016484691234691234,-0.04309899452399453,0.008985080660080658,explicit B_graph shaping
+Full-D4,full_seed42,d4_seed42,overall,600,q_src,-0.02655873524623524,-0.053152342772967764,-0.0006107718323343566,explicit B_graph shaping
+Full-D4,full_seed42,d4_seed42,overall,600,support_src,-0.04833333333333333,-0.08166666666666667,-0.015,explicit B_graph shaping
+Full-D4,full_seed42,d4_seed42,2wiki,200,em,0.02,-0.025,0.065,explicit B_graph shaping
+Full-D4,full_seed42,d4_seed42,2wiki,200,f1,-0.00334004884004884,-0.043951159951159946,0.037670558608058596,explicit B_graph shaping
+Full-D4,full_seed42,d4_seed42,2wiki,200,q_src,0.005707570207570209,-0.032660515873015876,0.044478781288156265,explicit B_graph shaping
+Full-D4,full_seed42,d4_seed42,2wiki,200,support_src,-0.01,-0.05,0.03,explicit B_graph shaping
+Full-D4,full_seed42,d4_seed42,hotpotqa,200,em,0,-0.05,0.05,explicit B_graph shaping
+Full-D4,full_seed42,d4_seed42,hotpotqa,200,f1,-0.009411477411477413,-0.05380152625152625,0.034629563492063475,explicit B_graph shaping
+Full-D4,full_seed42,d4_seed42,hotpotqa,200,q_src,-0.01562417582417583,-0.061172896825396846,0.029164426129426112,explicit B_graph shaping
+Full-D4,full_seed42,d4_seed42,hotpotqa,200,support_src,0.01,-0.045,0.065,explicit B_graph shaping
+Full-D4,full_seed42,d4_seed42,musique,200,em,-0.04,-0.095,0.015,explicit B_graph shaping
+Full-D4,full_seed42,d4_seed42,musique,200,f1,-0.036702547452547446,-0.08683666958041958,0.013465639221889213,explicit B_graph shaping
+Full-D4,full_seed42,d4_seed42,musique,200,q_src,-0.0697596001221001,-0.12250489966630587,-0.016912578688672554,explicit B_graph shaping
+Full-D4,full_seed42,d4_seed42,musique,200,support_src,-0.145,-0.22,-0.07,explicit B_graph shaping
+D4-P0,d4_seed42,p0_seed42,overall,600,em,0.21833333333333332,0.18,0.25833333333333336,writable-graph subsystem without B_graph shaping
+D4-P0,d4_seed42,p0_seed42,overall,600,f1,0.21223929365841127,0.17520092080441343,0.24953817219681187,writable-graph subsystem without B_graph shaping
+D4-P0,d4_seed42,p0_seed42,overall,600,q_src,0.25917432223277803,0.22047661394841553,0.2982231501664862,writable-graph subsystem without B_graph shaping
+D4-P0,d4_seed42,p0_seed42,overall,600,support_src,0.22333333333333333,0.18,0.26666666666666666,writable-graph subsystem without B_graph shaping
+D4-P0,d4_seed42,p0_seed42,2wiki,200,em,0.29,0.215,0.365,writable-graph subsystem without B_graph shaping
+D4-P0,d4_seed42,p0_seed42,2wiki,200,f1,0.3029818792318792,0.2297680423742924,0.3759110028860029,writable-graph subsystem without B_graph shaping
+D4-P0,d4_seed42,p0_seed42,2wiki,200,q_src,0.33431748529248545,0.25801659000721505,0.4090929759129759,writable-graph subsystem without B_graph shaping
+D4-P0,d4_seed42,p0_seed42,2wiki,200,support_src,0.15,0.085,0.215,writable-graph subsystem without B_graph shaping
+D4-P0,d4_seed42,p0_seed42,hotpotqa,200,em,0.2,0.14,0.26,writable-graph subsystem without B_graph shaping
+D4-P0,d4_seed42,p0_seed42,hotpotqa,200,f1,0.19752655677655678,0.13849874847374846,0.258488263125763,writable-graph subsystem without B_graph shaping
+D4-P0,d4_seed42,p0_seed42,hotpotqa,200,q_src,0.24316048534798537,0.17814897321428572,0.30878292086385833,writable-graph subsystem without B_graph shaping
+D4-P0,d4_seed42,p0_seed42,hotpotqa,200,support_src,0.205,0.125,0.29,writable-graph subsystem without B_graph shaping
+D4-P0,d4_seed42,p0_seed42,musique,200,em,0.165,0.1,0.23,writable-graph subsystem without B_graph shaping
+D4-P0,d4_seed42,p0_seed42,musique,200,f1,0.13620944496679793,0.0771242707659987,0.19609080537518034,writable-graph subsystem without B_graph shaping
+D4-P0,d4_seed42,p0_seed42,musique,200,q_src,0.20004499605786374,0.14152424081127202,0.2606953673114059,writable-graph subsystem without B_graph shaping
+D4-P0,d4_seed42,p0_seed42,musique,200,support_src,0.315,0.235,0.39,writable-graph subsystem without B_graph shaping
+Full-D1,full_seed42,d1_seed42,overall,600,em,0.018333333333333333,-0.013333333333333334,0.05,source-admissible credit component
+Full-D1,full_seed42,d1_seed42,overall,600,f1,0.014937485516432897,-0.01426033594816489,0.04426008636831006,source-admissible credit component
+Full-D1,full_seed42,d1_seed42,overall,600,q_src,0.11428514063908814,0.08100200719054346,0.14851701813659063,source-admissible credit component
+Full-D1,full_seed42,d1_seed42,overall,600,support_src,0.16333333333333333,0.12166666666666667,0.205,source-admissible credit component
+Full-D1,full_seed42,d1_seed42,2wiki,200,em,0.045,-0.005,0.095,source-admissible credit component
+Full-D1,full_seed42,d1_seed42,2wiki,200,f1,0.02906837606837606,-0.01787606837606838,0.07738461538461537,source-admissible credit component
+Full-D1,full_seed42,d1_seed42,2wiki,200,q_src,0.21305170940170953,0.14713430555555548,0.2780864209401711,source-admissible credit component
+Full-D1,full_seed42,d1_seed42,2wiki,200,support_src,0.25,0.18,0.32,source-admissible credit component
+Full-D1,full_seed42,d1_seed42,hotpotqa,200,em,0.045,-0.005,0.1,source-admissible credit component
+Full-D1,full_seed42,d1_seed42,hotpotqa,200,f1,0.03545959595959596,-0.016533062770562774,0.08875415764790756,source-admissible credit component
+Full-D1,full_seed42,d1_seed42,hotpotqa,200,q_src,0.0702401515151515,0.016063294552669548,0.1251423908730158,source-admissible credit component
+Full-D1,full_seed42,d1_seed42,hotpotqa,200,support_src,0.11,0.04,0.18,source-admissible credit component
+Full-D1,full_seed42,d1_seed42,musique,200,em,-0.035,-0.095,0.025,source-admissible credit component
+Full-D1,full_seed42,d1_seed42,musique,200,f1,-0.019715515478673375,-0.07236974158882051,0.03271031793498887,source-admissible credit component
+Full-D1,full_seed42,d1_seed42,musique,200,q_src,0.05956356100040308,0.009002127145515307,0.11199843278249519,source-admissible credit component
+Full-D1,full_seed42,d1_seed42,musique,200,support_src,0.13,0.06,0.2,source-admissible credit component
+Full-D0-FullEnv,full_seed42,d0_fullenv_seed42,overall,600,em,0.051666666666666666,0.02,0.08166666666666667,RL curriculum
+Full-D0-FullEnv,full_seed42,d0_fullenv_seed42,overall,600,f1,0.04786788211788211,0.01764851953601954,0.07804238747363741,RL curriculum
+Full-D0-FullEnv,full_seed42,d0_fullenv_seed42,overall,600,q_src,0.09674478808228812,0.06695521539802793,0.1271096681674807,RL curriculum
+Full-D0-FullEnv,full_seed42,d0_fullenv_seed42,overall,600,support_src,0.11666666666666667,0.08,0.15333333333333332,RL curriculum
+Full-D0-FullEnv,full_seed42,d0_fullenv_seed42,2wiki,200,em,0.09,0.04,0.14,RL curriculum
+Full-D0-FullEnv,full_seed42,d0_fullenv_seed42,2wiki,200,f1,0.0691492673992674,0.0248154075091575,0.11544569597069584,RL curriculum
+Full-D0-FullEnv,full_seed42,d0_fullenv_seed42,2wiki,200,q_src,0.11968021978021978,0.07286670787545786,0.16872521978021976,RL curriculum
+Full-D0-FullEnv,full_seed42,d0_fullenv_seed42,2wiki,200,support_src,0.105,0.055,0.155,RL curriculum
+Full-D0-FullEnv,full_seed42,d0_fullenv_seed42,hotpotqa,200,em,0.035,-0.02,0.09,RL curriculum
+Full-D0-FullEnv,full_seed42,d0_fullenv_seed42,hotpotqa,200,f1,0.044000000000000004,-0.01060436507936508,0.10070297619047619,RL curriculum
+Full-D0-FullEnv,full_seed42,d0_fullenv_seed42,hotpotqa,200,q_src,0.07676369047619047,0.022014697420634916,0.13311612599206352,RL curriculum
+Full-D0-FullEnv,full_seed42,d0_fullenv_seed42,hotpotqa,200,support_src,0.13,0.07,0.195,RL curriculum
+Full-D0-FullEnv,full_seed42,d0_fullenv_seed42,musique,200,em,0.03,-0.025,0.09,RL curriculum
+Full-D0-FullEnv,full_seed42,d0_fullenv_seed42,musique,200,f1,0.03045437895437895,-0.023297073065823057,0.08628376692751691,RL curriculum
+Full-D0-FullEnv,full_seed42,d0_fullenv_seed42,musique,200,q_src,0.09379045399045399,0.04051443226911977,0.14816237658175146,RL curriculum
+Full-D0-FullEnv,full_seed42,d0_fullenv_seed42,musique,200,support_src,0.115,0.04,0.19,RL curriculum
+Full-D6,full_seed42,d6_seed42,overall,600,em,0.0016666666666666668,-0.021666666666666667,0.025,Cost regularization
+Full-D6,full_seed42,d6_seed42,overall,600,f1,-0.0006512885262885237,-0.022647266853516857,0.0213870664058164,Cost regularization
+Full-D6,full_seed42,d6_seed42,overall,600,q_src,-0.008934029627779626,-0.031193550292300292,0.013284401738307985,Cost regularization
+Full-D6,full_seed42,d6_seed42,overall,600,support_src,-0.03333333333333333,-0.06333333333333334,-0.0033333333333333335,Cost regularization
+Full-D6,full_seed42,d6_seed42,2wiki,200,em,0.035,0,0.07,Cost regularization
+Full-D6,full_seed42,d6_seed42,2wiki,200,f1,0.017638583638583637,-0.015179761904761904,0.0520568376068375,Cost regularization
+Full-D6,full_seed42,d6_seed42,2wiki,200,q_src,0.014652869352869352,-0.016861185897435897,0.04670507173382167,Cost regularization
+Full-D6,full_seed42,d6_seed42,2wiki,200,support_src,-0.005,-0.04,0.03,Cost regularization
+Full-D6,full_seed42,d6_seed42,hotpotqa,200,em,0,-0.04,0.04,Cost regularization
+Full-D6,full_seed42,d6_seed42,hotpotqa,200,f1,0.0013134920634920678,-0.03918700396825396,0.042853670634920606,Cost regularization
+Full-D6,full_seed42,d6_seed42,hotpotqa,200,q_src,-0.01565079365079365,-0.05665232142857141,0.02513200396825394,Cost regularization
+Full-D6,full_seed42,d6_seed42,hotpotqa,200,support_src,-0.03,-0.08,0.02,Cost regularization
+Full-D6,full_seed42,d6_seed42,musique,200,em,-0.03,-0.075,0.015,Cost regularization
+Full-D6,full_seed42,d6_seed42,musique,200,f1,-0.02090594128094128,-0.060676469363969344,0.019212046287046272,Cost regularization
+Full-D6,full_seed42,d6_seed42,musique,200,q_src,-0.02580416458541458,-0.06793004903083028,0.01643935335497836,Cost regularization
+Full-D6,full_seed42,d6_seed42,musique,200,support_src,-0.065,-0.13,0,Cost regularization
+Full-D3,full_seed42,d3_seed42,overall,600,em,-0.0016666666666666668,-0.03,0.02666666666666667,legacy empty/no-intervention diagnostic only
+Full-D3,full_seed42,d3_seed42,overall,600,f1,-0.004097559847559846,-0.031188968554593553,0.022745009504384475,legacy empty/no-intervention diagnostic only
+Full-D3,full_seed42,d3_seed42,overall,600,q_src,-0.008448927692677693,-0.0341395137154512,0.01713240039474411,legacy empty/no-intervention diagnostic only
+Full-D3,full_seed42,d3_seed42,overall,600,support_src,-0.03166666666666667,-0.06333333333333334,0,legacy empty/no-intervention diagnostic only
+Full-D3,full_seed42,d3_seed42,2wiki,200,em,0.03,-0.015,0.075,legacy empty/no-intervention diagnostic only
+Full-D3,full_seed42,d3_seed42,2wiki,200,f1,0.015694139194139194,-0.028166666666666663,0.060695238095238,legacy empty/no-intervention diagnostic only
+Full-D3,full_seed42,d3_seed42,2wiki,200,q_src,0.026166758241758244,-0.013881249999999998,0.0672016094322344,legacy empty/no-intervention diagnostic only
+Full-D3,full_seed42,d3_seed42,2wiki,200,support_src,0,-0.04,0.04,legacy empty/no-intervention diagnostic only
+Full-D3,full_seed42,d3_seed42,hotpotqa,200,em,0.01,-0.035,0.055,legacy empty/no-intervention diagnostic only
+Full-D3,full_seed42,d3_seed42,hotpotqa,200,f1,0.008285714285714287,-0.03530952380952381,0.05192916666666661,legacy empty/no-intervention diagnostic only
+Full-D3,full_seed42,d3_seed42,hotpotqa,200,q_src,-0.005670238095238094,-0.04785401785714286,0.03589050595238094,legacy empty/no-intervention diagnostic only
+Full-D3,full_seed42,d3_seed42,hotpotqa,200,support_src,-0.03,-0.085,0.02,legacy empty/no-intervention diagnostic only
+Full-D3,full_seed42,d3_seed42,musique,200,em,-0.045,-0.1,0.01,legacy empty/no-intervention diagnostic only
+Full-D3,full_seed42,d3_seed42,musique,200,f1,-0.03627253302253301,-0.08834441253191255,0.016125537309912258,legacy empty/no-intervention diagnostic only
+Full-D3,full_seed42,d3_seed42,musique,200,q_src,-0.04584330322455322,-0.09606792478354977,0.002941354166666649,legacy empty/no-intervention diagnostic only
+Full-D3,full_seed42,d3_seed42,musique,200,support_src,-0.065,-0.135,0.005,legacy empty/no-intervention diagnostic only

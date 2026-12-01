@@ -10,6 +10,8 @@ python results/read_results.py summary results/table2/full_seed42.jsonl.gz
 
 The first evaluation reports 54.13 F1 for the primary policy. The second reports 53.29 F1 for the separately trained full policy used in the controlled ablations. Each uses the same 600 questions, 200 per dataset. In scored files the EM and F1 fields are fractions. The summary command reports points on the 0–100 scale. The field `paired_eval_key` identifies the same question across runs. Some paired differences in the paper use unrounded scores.
 
+[Table 2 paired intervals](table2_paired_intervals.csv) contains the archived bootstrap contrasts by dataset and overall. Differences in EM, F1 and support are on a 0–1 scale. Multiply by 100 for paper-scale points.
+
 ## Recorded GraphWrite-RL trajectories
 
 | File in `trajectories/` | Coverage | Contents |

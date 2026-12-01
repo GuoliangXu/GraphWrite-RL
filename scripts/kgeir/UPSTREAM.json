@@ -1,0 +1,12 @@
+{
+  "repository": "https://github.com/TiandaSun/KGEIR",
+  "commit": "c0bf0d2110657e5fcb477e00dda409cdc45cca31",
+  "source": "https://raw.githubusercontent.com/TiandaSun/KGEIR/c0bf0d2110657e5fcb477e00dda409cdc45cca31/kg_enhanced_mhqa.py",
+  "file": "vendor/kg_enhanced_mhqa.py",
+  "sha256": "5968e6d10cb26645619bade6dd873b55a1c3cdfa177404b90a62844b13633d3c",
+  "vendor_modified": false,
+  "functions_loaded_unchanged": ["extract_kg_from_paragraphs", "simple_fix_json", "identify_missing_information", "reason_over_kg", "print_knowledge_graph"],
+  "original_entrypoint_not_used": "kg_enhanced_qa_pipeline",
+  "original_evaluation_not_used": "evaluation/evaluation_MHQA.py",
+  "reason": "Use the complete frozen evaluation set and a real shared retriever; repair retry and graph-merge bookkeeping in the explicit wrapper. No gold-based coverage selection."
+}

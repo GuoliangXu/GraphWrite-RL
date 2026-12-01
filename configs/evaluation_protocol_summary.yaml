@@ -1,0 +1,39 @@
+protocol: frozen_evaluation_protocol
+
+answer_quality_metrics:
+  em: exact_match_after_normalization
+  f1: standard_squad_style_multiset_token_f1
+  sbert: answer_similarity_diagnostic_not_reward
+
+source_diagnostics:
+  graphwrite_rl:
+    support_semantics: Evidence-Ledger support over raw source reads before answer
+    q_src: epsilon-smoothed answer F1 multiplied by source support
+    violation_rate: average nonzero validity violation count per example
+  controlled_retrieval_baselines:
+    support_semantics: static retrieved-context diagnostic
+    comparable_to_evidence_ledger_support: false
+  graphrag_r1:
+    support_semantics: does not emit Evidence-Ledger fields
+
+reported_result_families:
+  rq1:
+    - in_domain_held_out_answer_quality
+    - popqa_out_of_domain_answer_quality
+    - source_diagnostic_semantics
+    - three_seed_training_stability
+  rq2:
+    - source_admissible_reward_ablation
+    - writable_graph_control_ablation
+    - graph_shaping_ablation
+    - blinded_semantic_support_evaluation
+    - prefix_fixed_branching_replay
+  rq3:
+    - fixed_action_replay
+    - deterministic_admissibility_stress
+  rq4:
+    - efficiency_behavior_cost
+    - no_action_cost_control
+    - grpo_advantage_decomposition
+    - paired_bootstrap_uncertainty
+    - qualitative_failure_taxonomy

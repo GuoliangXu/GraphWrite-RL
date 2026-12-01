@@ -1,0 +1,11 @@
+# Dependencies for checkpoint evaluation, building training records and analysis.
+# For the formal GPU training environment see configs/training_settings_summary.yaml.
+torch==2.7.0
+transformers==4.51.1
+peft==0.19.1
+accelerate==1.14.0
+networkx>=3,<4
+numpy
+pandas
+pyarrow
+safetensors

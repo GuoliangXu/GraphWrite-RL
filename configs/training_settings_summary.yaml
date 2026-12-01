@@ -1,0 +1,101 @@
+method: GraphWrite-RL
+purpose: submitted_paper_configuration
+
+formal_policy:
+  backbone: Qwen2.5-7B-Instruct
+  training_family: staged_GRPO_with_LoRA
+  primary_cross_method_seed: 42
+  matched_mechanism_seed: 42
+  stability_seeds: [42, 43, 44]
+  policy_results: primary_cross_method_run_plus_matched_mechanism_and_three_seed_stability_studies
+
+training_scale:
+  pre_stage_a_initializer:
+    dataset: 2wiki_training_only
+    usable_questions: 4176
+    synthesized_records: 102962
+    overlap_check: normalized_exact_question_string
+    overlap_with_formal_2wiki_train_questions: 0
+    overlap_with_formal_2wiki_heldout_questions: 0
+    selected_action_format_refinement_passes:
+      - label: refinement_pass_1
+        records: 450
+        epochs: 1
+      - label: refinement_pass_2
+        records: 623
+        epochs: 1
+      - label: refinement_pass_3
+        records: 623
+        epochs: 2
+      - label: refinement_pass_4
+        records: 1157
+        epochs: 1
+      - label: refinement_pass_5
+        records: 399
+        epochs: 1
+    final_refinement_records: 399
+    final_refinement_is_complete_initializer_size: false
+  stage_a_training_questions: 2400
+  stage_a_action_turn_records: 27506
+  stage_a_action_turn_components:
+    source_only: 12000
+    graph_navigation: 1106
+    no_write_recovery: 14400
+  stage_a_epochs: 1
+  stage_a_effective_batch_size: 16
+  stage_a_optimizer_steps: 1720
+  stage_b_grpo_steps: 200
+  stage_c_grpo_steps: 600
+  formal_split:
+    policy: train80_all
+    training_questions: 2400
+    heldout_questions: 600
+    train_test_id_overlap: 0
+    initializer_train_normalized_question_overlap: 0
+    initializer_heldout_normalized_question_overlap: 0
+
+reward_contract:
+  terminal_answer_credit: source_admissible
+  answer_quality_term: token_F1
+  source_grounded_term: Q_src
+  q_src_formula: epsilon_smoothed_f1_support_src
+  q_src_epsilon: 0.05
+  graph_shaping_mode: closed_chain_binary_graph_credit
+  graph_progress_potential_role: diagnostic_only
+  graph_potential_gamma: 1.0
+  graph_potential_terms:
+    - read
+    - task_support
+    - consumed
+    - navigation
+  validity_gate: hard_terminal_fail_closed
+  hard_terminal_gate_stages:
+    - stage_b
+    - stage_c
+  hard_terminal_gate_blocks_positive_reward_when:
+    - zero_f1
+    - zero_support_src
+    - invalid_or_malformed_action_or_answer
+    - nonzero_violation
+  terminal_evidence_basis: raw_sources_read_before_answer
+  generated_graph_state_terminal_evidence: forbidden
+
+runtime:
+  operating_system: Ubuntu 22.04.5 LTS
+  linux_kernel: "5.15"
+  system_memory: 1.0 TiB
+  primary_cross_method_training: 4 NVIDIA H800 PCIe GPUs for Stage-B/C
+  primary_cross_method_stage_a: 1 NVIDIA H800 PCIe GPU
+  matched_mechanism_and_stability_training: 4 NVIDIA H20 GPUs for Stage-B/C
+  h20_gpu_memory_mib_each: 97871
+  primary_nvidia_driver: "595.71.05"
+  python: "3.12.3"
+  pytorch: "2.7.0+cu128"
+  cuda: "12.8"
+  transformers: "4.51.1"
+  peft: "0.19.1"
+  vllm: "0.9.1"
+  verl: "0.9.0.dev"
+  ray: "2.55.1"
+  accelerate: "1.14.0"
+  sentence_transformers: "5.5.1"

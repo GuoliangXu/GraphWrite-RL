@@ -1,0 +1,2 @@
+- name: cograph_v32
+  _target_: cograph_r1.trainer.v32_agent_loop.CoGraphV32AgentLoop

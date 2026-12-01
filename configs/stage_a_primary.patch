@@ -1,0 +1,80 @@
+--- cograph_r1/env/v32_open_env.py
++++ cograph_r1/env/v32_open_env.py
+@@ -1173,24 +1173,5 @@
+     if not entity_norm or not text_norm:
+         return False
+-    if entity_norm in text_norm or text_norm in entity_norm:
+-        return True
+-    tokens = entity_norm.split()
+-    if len(tokens) >= 2:
+-        prefix2 = " ".join(tokens[:2])
+-        if len(prefix2) >= 6 and prefix2 in text_norm:
+-            return True
+-        if tokens[-1] in TITLE_QUALIFIER_TOKENS and len(tokens[0]) >= 3:
+-            if re.search(rf"(?<!\w){re.escape(tokens[0])}(?!\w)", text_norm):
+-                return True
+-        content_tokens = [token for token in tokens if token not in TITLE_QUALIFIER_TOKENS]
+-        if len(content_tokens) >= 2 and all(
+-            re.search(rf"(?<!\w){re.escape(token)}(?!\w)", text_norm) for token in content_tokens
+-        ):
+-            return True
+-    if len(tokens) >= 3:
+-        prefix1 = tokens[0]
+-        if len(prefix1) >= 4 and re.search(rf"(?<!\w){re.escape(prefix1)}(?!\w)", text_norm):
+-            return True
+-    return False
++    return entity_norm in text_norm or text_norm in entity_norm
+ 
+ 
+@@ -1220,6 +1201,4 @@
+     if "mother" in n_text:
+         intents.add("mother")
+-    if "occupation" in n_text or "profession" in n_text or "job" in n_text or "work" in n_text:
+-        intents.add("occupation")
+     if "father" in n_text:
+         intents.add("father")
+--- cograph_r1/eval/v32_source_verifier.py
++++ cograph_r1/eval/v32_source_verifier.py
+@@ -23,17 +23,4 @@
+     "father": ("father", "son of", "daughter of", "parents were", "second son"),
+     "mother": ("mother", "son of", "daughter of", "parents were", "by his wife", "by her husband"),
+-    "occupation": (
+-        "occupation",
+-        "profession",
+-        "worked as",
+-        "served as",
+-        "known as",
+-        "is a",
+-        "is an",
+-        "was a",
+-        "was an",
+-        "became a",
+-        "became an",
+-    ),
+     "place of birth": ("born in", "birthplace", "place of birth"),
+     "place of death": ("died in", "place of death"),
+@@ -105,6 +92,4 @@
+     if not n_relation or not n_text:
+         return False
+-    if n_relation == "place of birth" and re.search(r"\bborn\b.{0,80}\bin\b", n_text):
+-        return True
+     if whole_phrase_contains(n_text, n_relation):
+         return True
+--- cograph_r1/trainer/v32_agent_loop.py
++++ cograph_r1/trainer/v32_agent_loop.py
+@@ -465,8 +465,4 @@
+ 
+ def format_v32_state_for_prompt(state: dict[str, Any], max_history: int = 8, max_sources: int = 8) -> str:
+-    try:
+-        source_k = max(1, int(state.get("source_k") or 5))
+-    except (TypeError, ValueError):
+-        source_k = 5
+     parts = [
+         f"QUESTION: {state['query']}",
+@@ -494,5 +490,5 @@
+             "NO SOURCE CANDIDATES HAVE BEEN RETRIEVED YET.",
+             "You must start by retrieving source text, for example:",
+-            f'<|action|>{{"type":"retrieve_source","query":"<question keywords>","k":{source_k}}}<|/action|>',
++            '<|action|>{"type":"retrieve_source","query":"<question keywords>","k":5}<|/action|>',
+         ]
+ 
