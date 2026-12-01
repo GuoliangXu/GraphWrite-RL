@@ -27,6 +27,8 @@ python results/read_results.py summary results/table2/full_seed42.jsonl.gz
 
 The first command checks the six controls and 36 traps in the admissibility stress suite. The last two commands reproduce the Table 1 and Table 2 Full scores above. To rerun the stress cases against the source corpus, follow the [evaluation guide](scripts/README.md). The [trajectory guide](results/README.md) identifies which runs contain complete actions and observations and explains how to recover passage text from the frozen source corpus.
 
+The Table 1 baselines are NaiveGeneration, NaiveRAG, StandardRAG, LightRAG, PathRAG, HyperGraphRAG, Search-R1 and GraphRAG-R1. The additional matched comparison uses KGEIR.
+
 ## Run the primary policy
 
 The [final policy on Hugging Face](https://huggingface.co/GleonXu/GraphWrite-RL-7B) includes the four model shards and the matching nested adapter. The command below downloads the verified release revision.
