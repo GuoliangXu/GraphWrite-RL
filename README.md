@@ -27,7 +27,7 @@ PYTHONPATH=src python scripts/evaluate.py \
 
 ## Training
 
-Stage A uses supervised fine-tuning to teach tool use, citation and recovery. Stage B uses GRPO to train graph-assisted retrieval. Stage C emphasizes answer quality under the same source-support rule. Reproducing Stage A requires the separate action-format initializer. [Training code and commands](scripts/README.md) · [Frozen data and action targets](data/README.md)
+To train your own policy, start Stage A from a local Qwen2.5-7B-Instruct checkpoint and fine-tune it on the released tool-use, citation and recovery demonstrations. Continue from Stage A in Stage B to learn graph-assisted retrieval with GRPO, then from Stage B in Stage C to emphasize answer quality under the same source-support rule. In the paper, Stage A started from a Qwen checkpoint that had already been trained on the tool-action format. [Training code and commands](scripts/README.md) · [Frozen data and action targets](data/README.md)
 
 Table 1 baselines include NaiveGeneration, NaiveRAG, StandardRAG, LightRAG, PathRAG, HyperGraphRAG, Search-R1 and GraphRAG-R1. The additional comparison uses KGEIR.
 
