@@ -1,0 +1,497 @@
+[
+  {
+    "file": "trajectories/table1_graphwrite_7b.jsonl.gz",
+    "kind": "trace_capture",
+    "examples": 600,
+    "by_dataset": {
+      "2wiki": 200,
+      "hotpotqa": 200,
+      "musique": 200
+    },
+    "sha256": "abfb5886748c0ea8fc0e1eb5df99d2bae8bc0eb9c47ccff7331fa86c74273ea5",
+    "jsonl_sha256": "78fa2479c7aca0dc92b5ac6d2773bb69efaed14492659e770d4111f83b202c3a",
+    "original_input_sha256": "60bbda93fa281b99f3c70cb5635087c67422b50c60046a50d5817cacd41de423"
+  },
+  {
+    "file": "table1/in_domain/hypergraphrag.jsonl.gz",
+    "kind": "eval_rows",
+    "examples": 600,
+    "by_dataset": {
+      "2wiki": 200,
+      "hotpotqa": 200,
+      "musique": 200
+    },
+    "sha256": "a6942b15cd69971da1a8fa4d17f9d376163619d0e6bd60d8cf3c5a2327ad898c",
+    "jsonl_sha256": "51a20695764b1aeff92ae8f642b935b63376198425f1aed1212330641ef50aae",
+    "original_input_sha256": "4cc88eef7319c3f6809ab4997cf44f1c9838397da7a4dcc5037db75d1437a146",
+    "mean_answer_f1_x100": 17.9673
+  },
+  {
+    "file": "table1/in_domain/lightrag.jsonl.gz",
+    "kind": "eval_rows",
+    "examples": 600,
+    "by_dataset": {
+      "2wiki": 200,
+      "hotpotqa": 200,
+      "musique": 200
+    },
+    "sha256": "e3d251d3ac0718b7e9d59541db9a58054f4a5b8f32b8fd5bbac9bb233c10e7fb",
+    "jsonl_sha256": "1456ce1949f54984ac1a2e773ae336279cc960d3e8bf009a8b4834eef05e1076",
+    "original_input_sha256": "98368c6e02330838db0c4400f6377840f349d158e93527869fb575f56f87abd7",
+    "mean_answer_f1_x100": 31.0664
+  },
+  {
+    "file": "table1/in_domain/naive_generation.jsonl.gz",
+    "kind": "eval_rows",
+    "examples": 600,
+    "by_dataset": {
+      "2wiki": 200,
+      "hotpotqa": 200,
+      "musique": 200
+    },
+    "sha256": "25519c3f1facd3103f44f457a61a40e8820271871fa197f992a8eef71343dc5e",
+    "jsonl_sha256": "376e796dab9470b9ae352561f96f8051a4715d48f73932df105a5665242233df",
+    "original_input_sha256": "f5fc098692f29b063bc9e42811edf17de0f7550e7927d6ab2872d21f6f21624d",
+    "mean_answer_f1_x100": 17.1087
+  },
+  {
+    "file": "table1/in_domain/naive_rag.jsonl.gz",
+    "kind": "eval_rows",
+    "examples": 600,
+    "by_dataset": {
+      "2wiki": 200,
+      "hotpotqa": 200,
+      "musique": 200
+    },
+    "sha256": "d2fcbd9513545fceaaa06cef64554cb5565082e9984f0f942e85bdeca9c06f70",
+    "jsonl_sha256": "e374c4bf49ba413a7a31906a8cd8f42a53a5958e6b3207300bb1ec94732e52ca",
+    "original_input_sha256": "55ec38f98ade647f64a1994e603a8d1e6641a63839dee2fc6d3bc649c47dfb7b",
+    "mean_answer_f1_x100": 24.3296
+  },
+  {
+    "file": "table1/in_domain/graphwrite_rl.jsonl.gz",
+    "kind": "eval_rows",
+    "examples": 600,
+    "by_dataset": {
+      "2wiki": 200,
+      "hotpotqa": 200,
+      "musique": 200
+    },
+    "sha256": "6e9609d89adca9867c8d59c98f374a97b120496e23f740af778f4a5125a41dbd",
+    "jsonl_sha256": "933f52f2d78a66a077013b33042c670e77c26c5db7c7ad142a02b8a49c02b413",
+    "original_input_sha256": "a4263d636ca159ea6202d81afc34dbb38abbe37c984b9a9995e442eb70cc7b30",
+    "mean_answer_f1_x100": 54.1332
+  },
+  {
+    "file": "table1/in_domain/pathrag.jsonl.gz",
+    "kind": "eval_rows",
+    "examples": 600,
+    "by_dataset": {
+      "2wiki": 200,
+      "hotpotqa": 200,
+      "musique": 200
+    },
+    "sha256": "b131793110a2a52b9aa7cf35a7596a277bb6d484fd0b1782c0dd3ef1700cc74b",
+    "jsonl_sha256": "28e908efb6756b1bf094b3ef62141180cc8f181055b17326d4ba11ce26a4ebb3",
+    "original_input_sha256": "d43cd66e5bc4a13392abd254cb6ecd7915c2b320ba9a264be2e6da7e41b3bf13",
+    "mean_answer_f1_x100": 17.5029
+  },
+  {
+    "file": "table1/in_domain/standard_rag.jsonl.gz",
+    "kind": "eval_rows",
+    "examples": 600,
+    "by_dataset": {
+      "2wiki": 200,
+      "hotpotqa": 200,
+      "musique": 200
+    },
+    "sha256": "9da552241ca901a7a040eb57bf7c54c69e19ad03f97012b8cb246fef2476f4a0",
+    "jsonl_sha256": "c1d549e7acd31f9355568f66aab04fda628642a5e43722eaff5b82fe0f64b105",
+    "original_input_sha256": "665925bc4bf844e9ca6fb0aa0fa732afe545558f81b3337d45f7549c7f7d8d6b",
+    "mean_answer_f1_x100": 23.2484
+  },
+  {
+    "file": "table1/popqa/graphrag_r1_native_reference.jsonl.gz",
+    "kind": "eval_rows",
+    "examples": 1000,
+    "by_dataset": {
+      "popqa": 1000
+    },
+    "sha256": "f63f90f7e1a1a736956c0d82b6b2b0d23a11acd51d197e2be1a4999db3bc579b",
+    "jsonl_sha256": "f963ac38676cfd451b113a1e2c3e520d61b38f17baad3d172b7720d105c39da3",
+    "original_input_sha256": "2d098844274c30cc611d2a58296407a1e1883de4c90a7fbb0a0020dc8a15a4e6",
+    "mean_answer_f1_x100": 50.7969
+  },
+  {
+    "file": "table1/popqa/hypergraphrag.jsonl.gz",
+    "kind": "eval_rows",
+    "examples": 1000,
+    "by_dataset": {
+      "popqa": 1000
+    },
+    "sha256": "de38d14e536fb877a66ef02019134f3bdd23003f4ad73486d1dbb73a269ed8f2",
+    "jsonl_sha256": "63af6af31213c58b625558b0a4aa49321447c61b76af9a05ae89430e38e9b0d5",
+    "original_input_sha256": "cc7debd04ae62da390f284fd833e5650abc1e96555338b7c678a4becdc1b6665",
+    "mean_answer_f1_x100": 39.2641
+  },
+  {
+    "file": "table1/popqa/lightrag.jsonl.gz",
+    "kind": "eval_rows",
+    "examples": 1000,
+    "by_dataset": {
+      "popqa": 1000
+    },
+    "sha256": "e10e4bd511793566500e87d881d5cde4d0fa9a8c1431b19e91454b47eb035886",
+    "jsonl_sha256": "2763318ff23deadc18dfe5db52438c38a1b68c7073cc7ddaafe1d0dbb20e27e0",
+    "original_input_sha256": "c0feb2c797de8a3e1823dedf24eaeba9f94c4f6006e1ddcdbd0a5bd326192000",
+    "mean_answer_f1_x100": 47.3025
+  },
+  {
+    "file": "table1/popqa/naive_generation.jsonl.gz",
+    "kind": "eval_rows",
+    "examples": 1000,
+    "by_dataset": {
+      "popqa": 1000
+    },
+    "sha256": "dc5ad614111cabf339bccfee574c18477ee475a5d1b2b7084ef91af0bfaa19e3",
+    "jsonl_sha256": "e2e11cac7481ddde94824769850cd49606d53fc6546510d79cf325709a438bed",
+    "original_input_sha256": "ebbf9d7b0a05b9c0d704b083631bc6672105aefa2642332ac5a745af79288e4f",
+    "mean_answer_f1_x100": 11.4324
+  },
+  {
+    "file": "table1/popqa/naive_rag.jsonl.gz",
+    "kind": "eval_rows",
+    "examples": 1000,
+    "by_dataset": {
+      "popqa": 1000
+    },
+    "sha256": "dcf0b2d1db06e1940e060d7070d178dfaa47c8a18696fe4cbc1b0cee4693a2c1",
+    "jsonl_sha256": "98b5b47168872c576dddc0482886c094f6020266735cf3335eec05de2abb3f2f",
+    "original_input_sha256": "778821b56ed5f131cba28e20032b72b57cb411a41be5f7c8273301a3ef2b8e2e",
+    "mean_answer_f1_x100": 48.5073
+  },
+  {
+    "file": "table1/popqa/graphwrite_rl.jsonl.gz",
+    "kind": "eval_rows",
+    "examples": 1000,
+    "by_dataset": {
+      "popqa": 1000
+    },
+    "sha256": "c2c4fe7796a7148c606964dd5166c056b483cd3cb26624e375f5f63c76bb808b",
+    "jsonl_sha256": "288b76a51b079e89cd6f776aface39211a008f8a1f0879bc8752031643ad6cf2",
+    "original_input_sha256": "3d7817dd59ac38452a35a89caa29bc7919f73c07f5251d843d777175bf825d47",
+    "mean_answer_f1_x100": 49.6983
+  },
+  {
+    "file": "table1/popqa/pathrag.jsonl.gz",
+    "kind": "eval_rows",
+    "examples": 1000,
+    "by_dataset": {
+      "popqa": 1000
+    },
+    "sha256": "2c895de0d08b973eadc7550a41fea65f9c21710489c406feecaa11a6935f1318",
+    "jsonl_sha256": "c0864a427b941e56e21da6e863dbfc6d1ccf6abdc99f497415d22aa10b95da4f",
+    "original_input_sha256": "c1846f1e0e01a847d71c5d48aecf241f574c2217f484f9a76b81abd5eab6864c",
+    "mean_answer_f1_x100": 48.186
+  },
+  {
+    "file": "table1/popqa/standard_rag.jsonl.gz",
+    "kind": "eval_rows",
+    "examples": 1000,
+    "by_dataset": {
+      "popqa": 1000
+    },
+    "sha256": "ae9c8e01e24f2f8cca0e04f0058940ccb663a91e0b63d7582ab0246b459b1324",
+    "jsonl_sha256": "f80059000696403d378ae9f1af203783f07289e5df62568509eb15c50c8e2682",
+    "original_input_sha256": "7c5b1c026e3bb02a3970013b0dff57ff9d2473a25ec678172f26e428ba3d56b8",
+    "mean_answer_f1_x100": 49.6416
+  },
+  {
+    "file": "table1/in_domain/search_r1.jsonl.gz",
+    "kind": "eval_rows_with_recorded_generation",
+    "examples": 600,
+    "by_dataset": {
+      "2wiki": 200,
+      "hotpotqa": 200,
+      "musique": 200
+    },
+    "sha256": "3392ad12f69c1afffff5f6b2143acc403326753ef22b06ee8732552fdea1212a",
+    "jsonl_sha256": "55ad68f6d502d8e3a4437f43e4b44c62c754560ea723d1ea94fb3f978dfcb7be",
+    "original_input_sha256": "0e0e2a78741b90d463fe04964a5427ca6d3ae6b66bad3ffd8d0d5314682b7821",
+    "mean_answer_f1_x100": 43.9001
+  },
+  {
+    "file": "table1/popqa/search_r1.jsonl.gz",
+    "kind": "eval_rows_with_recorded_generation",
+    "examples": 1000,
+    "by_dataset": {
+      "popqa": 1000
+    },
+    "sha256": "142ce9add9b6c77f03ab7a5e767fbb796c76c0cd492ba6cf7750d42c8cf3e32a",
+    "jsonl_sha256": "1d28f8edc033f6c13be59e503961ec0e3a021a94cbacea5fff5fb3e5451218fd",
+    "original_input_sha256": "f8b9606ee317fc5037fa6ba09cff7e1647e8af01c900bfd145fa3b1c3f3cf6c9",
+    "mean_answer_f1_x100": 51.2796
+  },
+  {
+    "file": "table2/d6_no_cost_seed42.jsonl.gz",
+    "kind": "eval_rows",
+    "examples": 600,
+    "by_dataset": {
+      "2wiki": 200,
+      "hotpotqa": 200,
+      "musique": 200
+    },
+    "sha256": "3f7b5a163d11ea1fd860ec86f151c36432141c9e763cd04786471a8067c4b7a7",
+    "jsonl_sha256": "6b616925ab1b52615e4a0350ef242d384fa4206706165409092c94aff6d34d31",
+    "original_input_sha256": "f4da0b62d36f81c3b5210710ff31954914359b4ba9133f024bdb96fe9957fecc",
+    "mean_answer_f1_x100": 53.3597
+  },
+  {
+    "file": "table2/d0_fullenv_seed42.jsonl.gz",
+    "kind": "eval_rows",
+    "examples": 600,
+    "by_dataset": {
+      "2wiki": 200,
+      "hotpotqa": 200,
+      "musique": 200
+    },
+    "sha256": "e00d390ca202161293d29c37f34556e6094c510230348053ee22db178e6095c8",
+    "jsonl_sha256": "4909e0ee34d4bf32b0c09dc0e247e324b7fea201995b067a607f09acd2439cbf",
+    "original_input_sha256": "5455b52debce0fc68c77fef9731371c1309ce1b6b4fd4cf174fa62a7c0e3c5d8",
+    "mean_answer_f1_x100": 48.5078
+  },
+  {
+    "file": "table2/d1_seed42.jsonl.gz",
+    "kind": "eval_rows",
+    "examples": 600,
+    "by_dataset": {
+      "2wiki": 200,
+      "hotpotqa": 200,
+      "musique": 200
+    },
+    "sha256": "fb65b40c23f1dc53f620259ac71eb85051275509acac40c3c9339542ac3f897b",
+    "jsonl_sha256": "ed523185064af3014a92d66885902790ee69b0920d12b3d1841c944cd1a0dae6",
+    "original_input_sha256": "fb4e92f58f8be69e343f19993f1de51d9cd1d22b284d7e060c410cc2b24e5a1a",
+    "mean_answer_f1_x100": 51.8008
+  },
+  {
+    "file": "table2/p0_seed42.jsonl.gz",
+    "kind": "eval_rows",
+    "examples": 600,
+    "by_dataset": {
+      "2wiki": 200,
+      "hotpotqa": 200,
+      "musique": 200
+    },
+    "sha256": "6a319a471387e0d094fa055da5d9bed3b2f414cd1f5814e099e21657f8238229",
+    "jsonl_sha256": "fce24adc7ef5559d695e902f1f75fb350e0d6d3bcb8f18e1d0b3306b29f3a5b0",
+    "original_input_sha256": "8045e8b52328a6c01743f1fe06c2cb4243a6c178a61e55abd91aac0ab5c907e9",
+    "mean_answer_f1_x100": 33.7191
+  },
+  {
+    "file": "table2/w0_seed42.jsonl.gz",
+    "kind": "eval_rows",
+    "examples": 600,
+    "by_dataset": {
+      "2wiki": 200,
+      "hotpotqa": 200,
+      "musique": 200
+    },
+    "sha256": "654545496d571d90802825b3ba7f94dda15a27d7cbcad2d08d41ebf282b6716d",
+    "jsonl_sha256": "5661c57a055816f7ece08f1ed6055769d1b0b855683227dde7c9c9f5e99e45fe",
+    "original_input_sha256": "b9d0cafc1e5825f0c086489bd105a31c7d47e48825af3a33c6b0f65943d48d0a",
+    "mean_answer_f1_x100": 44.5167
+  },
+  {
+    "file": "table2/d3_seed42.jsonl.gz",
+    "kind": "eval_rows",
+    "examples": 600,
+    "by_dataset": {
+      "2wiki": 200,
+      "hotpotqa": 200,
+      "musique": 200
+    },
+    "sha256": "d1f648a96afedbdf9008e2f94b431634613176a545119d866204853fed4e20c1",
+    "jsonl_sha256": "e794d544f80efb2df13d6cf88be03e5f9c8d612eca095b097afd2285347dbacf",
+    "original_input_sha256": "0e718ba07eead97dbf6d747654e4c51bcb8b7b68243d5bb238a8b082957ce01f",
+    "mean_answer_f1_x100": 53.7043
+  },
+  {
+    "file": "table2/d4_seed42.jsonl.gz",
+    "kind": "eval_rows",
+    "examples": 600,
+    "by_dataset": {
+      "2wiki": 200,
+      "hotpotqa": 200,
+      "musique": 200
+    },
+    "sha256": "2da476e6176e89cddc09be771564c0db1fd7ee4a48f78a21d9b114b1a55a4064",
+    "jsonl_sha256": "9da60f44d5ef03c8ba3abbda032da6ebbae88ca4bb388ff2ab3c66c243ef849c",
+    "original_input_sha256": "dbd04a25a82752d7a663c77c98fcf0d0289e0f1661be64579a68d8949429f98d",
+    "mean_answer_f1_x100": 54.943
+  },
+  {
+    "file": "table2/full_seed42.jsonl.gz",
+    "kind": "eval_rows",
+    "examples": 600,
+    "by_dataset": {
+      "2wiki": 200,
+      "hotpotqa": 200,
+      "musique": 200
+    },
+    "sha256": "73da7f6c0bdb6f01aa5c073ecab37aa01a1034aef78f534d0162bfe57a1c1357",
+    "jsonl_sha256": "e1183597cbdcc7828024a9506d164007bcb1b95fce811996781e48ed454ef7d8",
+    "original_input_sha256": "b8d08e3f97cb50df50c13207afdafda490d6e1e3496b1208d1668eb1b2aa9d9e",
+    "mean_answer_f1_x100": 53.2946
+  },
+  {
+    "file": "table2/full_seed43.jsonl.gz",
+    "kind": "eval_rows",
+    "examples": 600,
+    "by_dataset": {
+      "2wiki": 200,
+      "hotpotqa": 200,
+      "musique": 200
+    },
+    "sha256": "3a5a425961ebf9c08288f4f8a5dd7607c057ca35c48b161decd2f0bdbf364ebe",
+    "jsonl_sha256": "4b69a7ba455695b1c7428c88284c640e061f2735cc587ea9b0364e4df223884f",
+    "original_input_sha256": "0eb60e5f423711b41e059f8eddb7c0b6f27fa61675eba4c1b96d8f23faaa0a1a",
+    "mean_answer_f1_x100": 54.8815
+  },
+  {
+    "file": "table2/full_seed44.jsonl.gz",
+    "kind": "eval_rows",
+    "examples": 600,
+    "by_dataset": {
+      "2wiki": 200,
+      "hotpotqa": 200,
+      "musique": 200
+    },
+    "sha256": "bd1e43cda82df6cbd3a7bf49b78a6beafab357312c07d2a34bb63037735da755",
+    "jsonl_sha256": "0a0b314bcd813ff6fd7cf0da795b4129edd80f508dc89ed33518d9de46949662",
+    "original_input_sha256": "5c8d8d5646346610aa507f0269b616f09068b86475b2f0e180a1fb47fcb971d5",
+    "mean_answer_f1_x100": 49.83
+  },
+  {
+    "file": "table2/t0_seed42.jsonl.gz",
+    "kind": "eval_rows",
+    "examples": 600,
+    "by_dataset": {
+      "2wiki": 200,
+      "hotpotqa": 200,
+      "musique": 200
+    },
+    "sha256": "dc9d383b95bc50236158267e09eb4a4daac818c821378a422f26ef77924d4e88",
+    "jsonl_sha256": "d1294e188071ac3a8d15e8b497d2bd31afa2b70f247261bb09de6121bf7ef63c",
+    "original_input_sha256": "d112c176a82e0dac647424aaf7e51ec259bf762866c459b80fc0a2873cb690e0",
+    "mean_answer_f1_x100": 34.5746
+  },
+  {
+    "file": "trajectories/replay_visible_masked.jsonl.gz",
+    "kind": "paired_traces",
+    "examples": 211,
+    "by_dataset": {
+      "2wiki": 142,
+      "hotpotqa": 43,
+      "musique": 26
+    },
+    "sha256": "c6b60ff25d75b39f03898d243d0dedc93546fb2bd7b0fea4f44590a6762bb26c",
+    "jsonl_sha256": "788765682927d4b4a0a135b3c1a5d43f83601db475ed8736374b03e49471c01f",
+    "original_input_sha256": "755c06011d2e3ec7d853aba6d5d279ab9449f298d7ebaf53da35809e97cd9d34"
+  },
+  {
+    "file": "trajectories/heuristic.jsonl.gz",
+    "kind": "recorded_trace",
+    "examples": 600,
+    "by_dataset": {
+      "2wiki": 200,
+      "hotpotqa": 200,
+      "musique": 200
+    },
+    "sha256": "21113b2d1e9540b26c051c35fd74f17f7ac33e596705806c8193527bf8208a58",
+    "jsonl_sha256": "2ae21364fc79e26dd9d8e5f9751575410da991da8945b6cceee4a78282c622d4",
+    "original_input_sha256": "f717b2c6e6e43532adb00dace47cb7d92d82e09a28f74c2f2acbe2234f3451b8"
+  },
+  {
+    "file": "controls/heuristic.jsonl.gz",
+    "kind": "eval_rows",
+    "examples": 600,
+    "by_dataset": {
+      "2wiki": 200,
+      "hotpotqa": 200,
+      "musique": 200
+    },
+    "sha256": "5f958a03332780e03ab7c0db46b974aa2eb99aea4a494dd625b742013ea43cf8",
+    "jsonl_sha256": "e90b4ab50acfe56a492608614080c7f6921947bfd6b2be9f8c40c83069f3f8ea",
+    "original_input_sha256": "6ea63884167e1c0e70a8d7b45b4f70a8ed29f5167b59be7b9708538a69f9b049",
+    "mean_answer_f1_x100": 47.3135
+  },
+  {
+    "file": "trajectories/drop50.jsonl.gz",
+    "kind": "recorded_trace",
+    "examples": 600,
+    "by_dataset": {
+      "2wiki": 200,
+      "hotpotqa": 200,
+      "musique": 200
+    },
+    "sha256": "6f4c781064ab93782bd9432ee8deab908d518ddbc76e3fc43f5554354a63bc9e",
+    "jsonl_sha256": "b2fae4b2f143358e0bb51507998fbd1868925f2be56c4e8b76051e9a0423e38d",
+    "original_input_sha256": "285770344c9c0b781ef9d648d9eb955238d6b2aaedd27306b2a5a4640b65aaee"
+  },
+  {
+    "file": "controls/drop50.jsonl.gz",
+    "kind": "eval_rows",
+    "examples": 600,
+    "by_dataset": {
+      "2wiki": 200,
+      "hotpotqa": 200,
+      "musique": 200
+    },
+    "sha256": "6981b75a1768b692f6f4698ebf98fdec1faa6fec8b559f0f4dac2ae2cfde0f5f",
+    "jsonl_sha256": "d1eddeacf03f1d6a71cf183baf76755c5c7104f510e87de605f71195c1548e19",
+    "original_input_sha256": "fc7fa4ca2196d84af874159698fbb196c3b54a249a8bb5e003a2972782652f1e",
+    "mean_answer_f1_x100": 53.4096
+  },
+  {
+    "file": "controls/kgeir.jsonl.gz",
+    "kind": "retrieval_and_model_calls",
+    "examples": 600,
+    "by_dataset": {
+      "2wiki": 200,
+      "hotpotqa": 200,
+      "musique": 200
+    },
+    "sha256": "4404507ec29de3eb515ffb80cb60a4ca120a01e3c24e435fc09c8cec9d989702",
+    "jsonl_sha256": "1bce1eb5c847b2c54c8072e27a42621775da81eb17313dae5cc89981d14e0db3",
+    "original_input_sha256": "4fb22a2eaa83353dfaff7fbbf3993f5a2787b409b70d07c01848d39aa44fe8ca",
+    "mean_answer_f1_x100": 29.6789
+  },
+  {
+    "file": "controls/visible_source_judgments.jsonl.gz",
+    "kind": "judge_labels",
+    "examples": 1200,
+    "by_dataset": {
+      "2wiki": 400,
+      "hotpotqa": 400,
+      "musique": 400
+    },
+    "sha256": "4859076ac1c435a8f79c142938aa21167ec86ad553a3490736e36e8fbe67ea26",
+    "jsonl_sha256": "bf9ebd043910148b380d0d40bca68d63d6c13a5d7bb0ba4be4df4578607b640a",
+    "original_input_sha256": "ce1bf3b405ec6548c1e87f055d30f43988dc2e9db6fcc6974438f491e4472cb2",
+    "mean_answer_f1_x100": 49.0166
+  },
+  {
+    "file": "controls/cited_source_judgments.jsonl.gz",
+    "kind": "judge_labels",
+    "examples": 1200,
+    "by_dataset": {
+      "2wiki": 400,
+      "hotpotqa": 400,
+      "musique": 400
+    },
+    "sha256": "2c844e4758721ace395f8414bc7e4316dadae180eb0a43024d04072427c52a81",
+    "jsonl_sha256": "c904f1515fb286f30f777161fb01964392c4b0dfdf94b8eb711745108c4d8ebc",
+    "original_input_sha256": "f4d89193b29de01080e80b3b33a462973a6f573bf49d8d6af569f092ec58824e"
+  }
+]

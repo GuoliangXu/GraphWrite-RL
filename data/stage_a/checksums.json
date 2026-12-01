@@ -1,0 +1,18 @@
+{
+  "table1": {
+    "source_only": 12000,
+    "graph_navigation": 1106,
+    "recovery": 14400,
+    "records": 27506,
+    "uncompressed_sha256": "ef75a476e7dd7edd7b4692fb37a33343b99f81e50d911e81463e82a041529fa6",
+    "gzip_sha256": "b32c630a52da2659dd2f51a6a85d12247cf4d9cac37397a651e320e8f357d1fb"
+  },
+  "table2": {
+    "source_only": 12000,
+    "graph_navigation": 1155,
+    "recovery": 14400,
+    "records": 27555,
+    "uncompressed_sha256": "c083b0883eb22fc82ac4a8f9e2cd5e9e825492ad8506899dd87d8eb2b7c09cf4",
+    "gzip_sha256": "918176c44d182f3c98ebf23dc7611483c32132cad47345717847617da62368c4"
+  }
+}

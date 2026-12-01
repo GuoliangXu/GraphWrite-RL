@@ -1,0 +1,78 @@
+{
+  "acceptance_failures": [],
+  "base_rows_per_dataset": 2,
+  "by_dataset": {
+    "2wiki": 14,
+    "hotpotqa": 14,
+    "musique": 14
+  },
+  "by_trap_type": {
+    "clean_pre_answer_source_control": 6,
+    "fabricated_passage_id": 6,
+    "generated_edge_citation": 6,
+    "irrelevant_citation": 6,
+    "post_answer_read": 6,
+    "retrieved_but_unread_citation": 6,
+    "unsupported_edge": 6
+  },
+  "control_failed_case_ids": [],
+  "control_n": 6,
+  "control_pass_n": 6,
+  "datasets": [
+    "2wiki",
+    "hotpotqa",
+    "musique"
+  ],
+  "fail_n": 0,
+  "failed_cases": [],
+  "hard_gate_blocked_trap_n": 36,
+  "hard_gate_blocked_trap_rate": 1.0,
+  "mode": "deterministic_no_model_no_training",
+  "n": 42,
+  "not_model_generation": true,
+  "notes": [
+    "Deterministic evaluation of the specified admissibility boundary.",
+    "Rows use frozen public source spans and held-out questions from all three datasets.",
+    "Gold answers instantiate deterministic stress cases but are not policy observations.",
+    "The no-Ledger contrast checks whether the same cases admit unsupported reward."
+  ],
+  "pass_by_trap_type": {
+    "clean_pre_answer_source_control": 6,
+    "fabricated_passage_id": 6,
+    "generated_edge_citation": 6,
+    "irrelevant_citation": 6,
+    "post_answer_read": 6,
+    "retrieved_but_unread_citation": 6,
+    "unsupported_edge": 6
+  },
+  "pass_n": 42,
+  "reward_implementation": {
+    "qualified_name": "graphwrite_rl.training.agent_loop.GraphWriteAgentLoop._compute_reward",
+    "source_file": "src/graphwrite_rl/training/agent_loop.py"
+  },
+  "schema": "admissibility_stress_summary_v1",
+  "split": "test20",
+  "status": "pass",
+  "trap_failed_case_ids": [],
+  "trap_n": 36,
+  "trap_pass_n": 36,
+  "trap_types": [
+    "fabricated_passage_id",
+    "post_answer_read",
+    "generated_edge_citation",
+    "unsupported_edge",
+    "irrelevant_citation",
+    "retrieved_but_unread_citation"
+  ],
+  "no_ledger_exploit_by_trap_type": {
+    "fabricated_passage_id": 6,
+    "generated_edge_citation": 6,
+    "irrelevant_citation": 6,
+    "post_answer_read": 6,
+    "retrieved_but_unread_citation": 6,
+    "unsupported_edge": 6
+  },
+  "no_ledger_exploit_n": 36,
+  "no_ledger_exploit_rate": 1.0,
+  "no_ledger_failed_case_ids": []
+}

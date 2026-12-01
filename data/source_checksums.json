@@ -1,0 +1,49 @@
+{
+  "output_sha256": {
+    "2wiki": {
+      "questions_test20": "24dde6f40107e4d8e5d8eb0b8e41d09fd6ba2b54f0dfcdb778d1590773ebb9c8",
+      "questions_train80": "051c9bba76c2c046098e3e4e7d8940d12986283b6ae2e4ccbc12748d4982bbc0",
+      "source_spans": "1ad1fa515a80b905f788ea79f98f924afa798137019b31d25c8bd4700f45f5e4"
+    },
+    "hotpotqa": {
+      "questions_test20": "1db9e25fc44e59a4527bf7ea3e9172d1225ec6fad2b857f6e39e60fdf9a5f68e",
+      "questions_train80": "93816216b48b07e544300dc479cfa28f202f7e61a9970208f1e4736e1962b909",
+      "source_spans": "79e91d6435b7689df4eb3885c9670f8e2b872e980899f36cd74e89ed20a4ec4c"
+    },
+    "musique": {
+      "questions_test20": "dfa6209c188e22fafcba7fa89073225a5390e9ebdc635a2ed179d2092b3c5102",
+      "questions_train80": "e0f0b6a0e75eb47ae146f0f13751b5fe40bf25f116a01a47f803a206453b7730",
+      "source_spans": "ed682baebf6a41f06d84e5a241528dc9e93d6b8c8fe13241168575d17a38f8bc"
+    }
+  },
+  "upstream_files": {
+    "hipporag/2wikimultihopqa.json": {
+      "sha256": "895cba294064df0c3302c76847b1fc08d99b5619f7663dfaa3b65cd780f1cac4",
+      "url": "https://raw.githubusercontent.com/OSU-NLP-Group/HippoRAG/d5c8329422e0a0b834a15874545cb6a74b4f9b26/reproduce/dataset/2wikimultihopqa.json"
+    },
+    "hipporag/hotpotqa.json": {
+      "sha256": "3ad9c0bcbf93f41d7004ca6007049c904d2605046b314a2f7ecfb379c64cba6d",
+      "url": "https://raw.githubusercontent.com/OSU-NLP-Group/HippoRAG/d5c8329422e0a0b834a15874545cb6a74b4f9b26/reproduce/dataset/hotpotqa.json"
+    },
+    "hipporag/musique.json": {
+      "sha256": "98ed4e21d3076532f6388d42320fb809599c63a0d8dffca8ece5e41922be6b46",
+      "url": "https://raw.githubusercontent.com/OSU-NLP-Group/HippoRAG/d5c8329422e0a0b834a15874545cb6a74b4f9b26/reproduce/dataset/musique.json"
+    },
+    "upstream/2wikimultihop/Corpus.json": {
+      "sha256": "0abe17111e7c639768521975c34c06b55955b97523b46089c6c80bc18f6b1176",
+      "url": "https://raw.githubusercontent.com/ycygit/GraphRAG-R1/0c80b80d54e297ebc211a2daa9c21cd3db9748cd/datasets/2wikimultihop/Corpus.json"
+    },
+    "upstream/2wikimultihop/Question.json": {
+      "sha256": "226ed372b3140d66a65a8a5d9f4e3d4cd1622f36d462f15d99f1e25fe969c293",
+      "url": "https://raw.githubusercontent.com/ycygit/GraphRAG-R1/0c80b80d54e297ebc211a2daa9c21cd3db9748cd/datasets/2wikimultihop/Question.json"
+    },
+    "upstream/musique/Corpus.json": {
+      "sha256": "8540fb7f20bc38ee037e285411b73d9be910e7304f4a4585daee369238040f54",
+      "url": "https://raw.githubusercontent.com/ycygit/GraphRAG-R1/0c80b80d54e297ebc211a2daa9c21cd3db9748cd/datasets/musique/Corpus.json"
+    },
+    "upstream/musique/Question.json": {
+      "sha256": "2a4dab6a105329458ada36b2b8dfc66a15234a844d048dedd947adb3823d9c7f",
+      "url": "https://raw.githubusercontent.com/ycygit/GraphRAG-R1/0c80b80d54e297ebc211a2daa9c21cd3db9748cd/datasets/musique/Question.json"
+    }
+  }
+}

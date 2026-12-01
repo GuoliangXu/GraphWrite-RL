@@ -1,0 +1,32 @@
+{
+  "by_dataset": {
+    "2wiki": 4584,
+    "hotpotqa": 3405,
+    "musique": 2757
+  },
+  "candidate_bank_hash": "6208fd2b0931d2605468c95d1ac410c802ca8c5428857aca9c2867893b3e86a9",
+  "candidate_bank_path": "results/analysis/v4_formal_oie/frozen_oie_v1_fullpublic_all_datasets_20260621/bank.merged.jsonl",
+  "code_identity": "allbank_sha256:6208fd2b0931d2605468c95d1ac410c802ca8c5428857aca9c2867893b3e86a9;components:2",
+  "component_count": 2,
+  "components": [
+    {
+      "bank_hash": "64e3d704df9095476e4ca68b53d8172d24251c6206022b9f3ce960ef32d7e966",
+      "bank_path": "results/analysis/v4_formal_oie/frozen_oie_v1_fullpublic_2wiki_fe4target_20260620/bank.merged.jsonl",
+      "manifest_hash": "60314b2e57c48a6393d95014e5384eba43fc34b2b34ee0a98f6147c6d1a89c13",
+      "manifest_path": "results/analysis/v4_formal_oie/frozen_oie_v1_fullpublic_2wiki_fe4target_20260620/manifest.merged.json"
+    },
+    {
+      "bank_hash": "2b434f32ce4fae23fdeb99cc5fad7bd6e5c94c7dbd7c148ad6c245bce32c755d",
+      "bank_path": "results/analysis/v4_formal_oie/frozen_oie_v1_fullpublic_hotpotqa_musique_8shard_20260621/bank.merged.jsonl",
+      "manifest_hash": "a33a6040d329752f0fff83395e531b945f32cc739754cb2c4f1a66a92ef0b167",
+      "manifest_path": "results/analysis/v4_formal_oie/frozen_oie_v1_fullpublic_hotpotqa_musique_8shard_20260621/manifest.merged.json"
+    }
+  ],
+  "contract": "Merged frozen public-corpus OIE candidate bank.  No extraction, gold critical-edge labels, row-local answer spans, or policy-generated edges are inputs to this merge.",
+  "formal_claim_allowed": true,
+  "formal_claim_blockers": [],
+  "proposer_id": "frozen_oie_v1_fullpublic_all_datasets",
+  "proposer_type": "offline_oie_candidate_bank_merged_public_corpus",
+  "row_count": 10746,
+  "schema": "v4_formal_oie_allbank_manifest_1"
+}
