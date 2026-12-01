@@ -8,7 +8,7 @@ GraphWrite-RL trains an agent to retain relations from passages it has read. The
 
 | Paper result | Policy | Mean EM | Mean F1 | Resources |
 | --- | --- | ---: | ---: | --- |
-| Table 1, main comparison | Qwen2.5-7B-Instruct, Stage C | 45.33 | 54.13 | [600 trajectories](results/trajectories/table1_graphwrite_7b.jsonl.gz) |
+| Table 1, main comparison | Qwen2.5-7B-Instruct, Stage C | 45.33 | 54.13 | [Final model](https://huggingface.co/GleonXu/GraphWrite-RL-7B) · [600 trajectories](results/trajectories/table1_graphwrite_7b.jsonl.gz) |
 | Table 2, Full | Independently trained ablation policy, seed 42 | 45.33 | 53.29 | [600 evaluation records](results/table2/full_seed42.jsonl.gz) |
 | Table 2, queryable writes without auxiliary graph credit | Same ablation protocol, graph bonus disabled | 46.00 | 54.94 | [600 evaluation records](results/table2/d4_seed42.jsonl.gz) |
 
@@ -29,13 +29,13 @@ The first command checks the six controls and 36 traps in the admissibility stre
 
 ## Run the primary policy
 
-The final checkpoint is being restored and checked before public release. The model download command below will be available once those checks finish. The frozen data and result archives above can already be used.
+The [final policy on Hugging Face](https://huggingface.co/GleonXu/GraphWrite-RL-7B) includes the four model shards and the matching nested adapter. The command below downloads the verified release revision.
 
 Use a Python environment with a compatible PyTorch installation. From the repository root:
 
 ```sh
 python -m pip install -r requirements.txt
-python -c "from huggingface_hub import snapshot_download; snapshot_download('GleonXu/GraphWrite-RL-7B', local_dir='checkpoints/graphwrite-7b')"
+python -c "from huggingface_hub import snapshot_download; snapshot_download('GleonXu/GraphWrite-RL-7B', revision='a4e421619b9697fe0209882be009b092967594cc', local_dir='checkpoints/graphwrite-7b')"
 python data/prepare_sources.py --output artifacts/formal
 mkdir -p runs/demo
 PYTHONPATH=src python scripts/evaluate.py \
@@ -56,4 +56,4 @@ Stage A starts from a separately trained action-format checkpoint. Supply that c
 
 ## License
 
-Our source code is released under the [MIT License](LICENSE). The benchmark data and source text retain their original licenses. See the [data guide](data/README.md) for attribution and derived data terms. The final checkpoint derives from Qwen2.5-7B-Instruct, distributed under Apache 2.0.
+Our source code is released under the [MIT License](LICENSE). The benchmark data and source text retain their original licenses. See the [data guide](data/README.md) for attribution and derived data terms. The final checkpoint derives from Qwen2.5-7B-Instruct and is available under Apache 2.0. See the [model card](https://huggingface.co/GleonXu/GraphWrite-RL-7B).
