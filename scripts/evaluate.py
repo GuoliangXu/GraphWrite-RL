@@ -68,6 +68,10 @@ def parse_args(argv: Sequence[str] | None = None) -> argparse.Namespace:
     ap.add_argument("--seed", type=int, default=42)
     ap.add_argument("--gpu", default="0")
     ap.add_argument(
+        "--device", choices=("auto", "cpu", "cuda", "mps"), default="auto",
+        help="Place the parent model and adapter on one device, or allow automatic placement.",
+    )
+    ap.add_argument(
         "--num-shards",
         type=int,
         default=1,
@@ -201,12 +205,14 @@ def load_model_and_tokenizer(args: argparse.Namespace):
         "float16": torch.float16,
         "bfloat16": torch.bfloat16,
     }[args.torch_dtype]
+    device = getattr(args, "device", "auto")
+    device_map = "auto" if device == "auto" else {"": device}
     model = AutoModelForCausalLM.from_pretrained(
         args.model,
         torch_dtype=dtype,
         trust_remote_code=args.trust_remote_code,
         attn_implementation=args.attn_implementation,
-        device_map="auto",
+        device_map=device_map,
     )
     adapter_dir = resolve_lora_adapter_dir(
         model_dir=args.model,
@@ -224,7 +230,12 @@ def load_model_and_tokenizer(args: argparse.Namespace):
                 "Install peft or export a fully merged HF checkpoint before eval."
             ) from exc
         print(f"[ours-eval] loading PEFT LoRA adapter: {adapter_dir}", flush=True)
-        model = PeftModel.from_pretrained(model, str(adapter_dir))
+        model = PeftModel.from_pretrained(
+            model,
+            str(adapter_dir),
+            device_map=device_map,
+            torch_device=None if device == "auto" else device,
+        )
         if not hasattr(model, "merge_and_unload"):
             raise RuntimeError(f"loaded PEFT adapter at {adapter_dir}, but merge_and_unload is unavailable")
         model = model.merge_and_unload()

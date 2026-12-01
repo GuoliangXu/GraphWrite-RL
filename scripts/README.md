@@ -18,7 +18,9 @@ python scripts/evaluate.py --model "$MODEL_DIR" --nested-lora-adapter-mode requi
   --run-id example --datasets hotpotqa --limit-per-dataset 1
 ```
 
-The runtime loads the parent model, applies the nested PEFT adapter, then decodes greedily. Output files contain the per-question metrics and answers. Use a new output directory on each run. The names `cograph_r1` and `v32` in the runtime are the identifiers used to train and score the checkpoints. `src/graphwrite_rl/` preserves the method snapshot from the paper's code supplement. Use the runtime through the commands here to retain the checkpoint's original prompt and action protocol.
+The runtime loads the parent model, applies the nested PEFT adapter, then decodes greedily. Device placement defaults to `auto`. To keep both the parent and the adapter in CPU memory throughout loading and inference, append `--device cpu`. For a single accelerator, use `--device cuda` or `--device mps`. The selected device must have enough memory to load the model and merge the adapter.
+
+Output files contain the per-question metrics and answers. Use a new output directory on each run. The names `cograph_r1` and `v32` in the runtime are the identifiers used to train and score the checkpoints. `src/graphwrite_rl/` preserves the method snapshot from the paper's code supplement. Use the runtime through the commands here to retain the checkpoint's original prompt and action protocol.
 
 ## Ledger checks
 
