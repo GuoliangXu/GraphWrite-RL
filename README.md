@@ -37,7 +37,7 @@ Use a Python environment with a compatible PyTorch installation. From the reposi
 
 ```sh
 python -m pip install -r requirements.txt
-python -c "from huggingface_hub import snapshot_download; snapshot_download('GleonXu/GraphWrite-RL-7B', revision='a4e421619b9697fe0209882be009b092967594cc', local_dir='checkpoints/graphwrite-7b')"
+python -c "from huggingface_hub import snapshot_download; snapshot_download('GleonXu/GraphWrite-RL-7B', revision='055174d418fa2d877994bf8542f761da73802899', local_dir='checkpoints/graphwrite-7b')"
 python data/prepare_sources.py --output artifacts/formal
 mkdir -p runs/demo
 PYTHONPATH=src python scripts/evaluate.py \
@@ -59,3 +59,17 @@ Stage A starts from a separately trained action-format checkpoint. Supply that c
 ## License
 
 Our source code is released under the [MIT License](LICENSE). The benchmark data and source text retain their original licenses. See the [data guide](data/README.md) for attribution and derived data terms. The final checkpoint derives from Qwen2.5-7B-Instruct and is available under Apache 2.0. See the [model card](https://huggingface.co/GleonXu/GraphWrite-RL-7B).
+
+## Citation
+
+If you use GraphWrite-RL in your research, please cite the paper.
+
+```bibtex
+@article{xu2027graphwriterl,
+  author  = {Xu, Guoliang and Corter, James E.},
+  title   = {{GraphWrite-RL}: Writable Graph Control with Source-Admissible Reinforcement Learning},
+  journal = {Proceedings of the AAAI Conference on Artificial Intelligence},
+  year    = {2027},
+  note    = {Accepted for publication at AAAI-27}
+}
+```

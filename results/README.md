@@ -52,3 +52,5 @@ Omit `--id` to expand all records as JSONL. UTF-8 digests are verified when expa
 ## Benchmark attribution
 
 These experiments use the questions and source collections of [2WikiMultiHopQA](https://github.com/Alab-NII/2wikimultihop) (Ho et al., 2020), [HotpotQA](https://hotpotqa.github.io/) (Yang et al., 2018), [MuSiQue](https://github.com/StonyBrookNLP/musique) (Trivedi et al., 2022), and [PopQA](https://github.com/AlexTMallen/adaptive-retrieval) (Mallen et al., 2023). Existing questions and passages, including Wikipedia contributions, retain their original terms. HotpotQA and its processed Wikipedia corpus are distributed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). MuSiQue is distributed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Our exported fields pair the original items with generated actions, answers, and observed metrics.
+
+Please cite [GraphWrite-RL](../README.md#citation) when using the released trajectories or evaluation results.

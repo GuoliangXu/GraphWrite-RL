@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use GraphWrite-RL in your research, please cite the paper below."
+title: GraphWrite-RL
+type: software
+authors:
+  - family-names: Xu
+    given-names: Guoliang
+  - family-names: Corter
+    given-names: James E.
+repository-code: https://github.com/GuoliangXu/GraphWrite-RL
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Xu
+      given-names: Guoliang
+    - family-names: Corter
+      given-names: James E.
+  title: "GraphWrite-RL: Writable Graph Control with Source-Admissible Reinforcement Learning"
+  journal: Proceedings of the AAAI Conference on Artificial Intelligence
+  year: 2027
+  status: in-press
+  notes: Accepted for publication at AAAI-27.
